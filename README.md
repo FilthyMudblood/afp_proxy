@@ -85,13 +85,41 @@ Point `child` in the config at your stdio MCP server.
 `calibrate` measures this host and freezes `Δ`.
 Do not reuse a `Δ` from another machine.
 
-Every `tools/call` needs:
+The proxy listens on `http://127.0.0.1:8787/mcp` by default.
 
-- a signed `X-AFP-Peer-Key`
-- a `claimed` time budget in seconds
+## Connecting a client
 
+A stock MCP client can open a session.
+`initialize`, `notifications/initialized`, and `tools/list` work as Streamable HTTP.
+Standalone SSE `GET /mcp` is not offered.
+
+`tools/call` is stricter than a normal MCP server.
+Every call needs a caller identity and a `claimed` time budget in seconds.
 Missing either one is refused.
 The worker is not entered.
+
+Put `claimed` in `X-AFP-Claimed`, or in `params._meta.afp.claimed`.
+If both are present, they must agree.
+
+Identity depends on config:
+
+- Default: send `X-AFP-Peer-Key`, or `Authorization: Bearer ...`.
+- `"require_peer_sig": true`: `X-AFP-Peer-Key` must be an Ed25519 public key, and the client must also send `X-AFP-Timestamp`, `X-AFP-Nonce`, and `X-AFP-Signature`.
+  The signature covers `method`, tool name, `claimed`, timestamp, and nonce.
+
+Claude Desktop, Cursor, and other stock clients do not send these fields today.
+Use them to inspect the server, then call tools with a client that can add the headers.
+The included demo client does that:
+
+```bash
+go build -o demo-client ./cmd/demo-client
+./afp-proxy keygen --out caller
+./demo-client --url http://127.0.0.1:8787/mcp --key "$(cat caller.pub)" --priv "$(cat caller.key)" --tool ping --claimed 1
+```
+
+`keygen` prints a public key and a private key.
+Keep the private key on the caller.
+Do not commit `*.key`.
 
 ## What it does not claim
 
@@ -102,3 +130,7 @@ It does not meter disk.
 It has not yet been measured on a real remote network with a live LLM client.
 
 Stage evidence and the longer research record are in `PROGRESS.md`.
+
+## License
+
+Apache License 2.0. See `LICENSE`.
