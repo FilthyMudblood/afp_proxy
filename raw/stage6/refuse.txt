@@ -1,0 +1,5 @@
+session 73e959bcebde9bd2d6df1d006e0dab21
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798707623030372000-0
+call_http status=200 elapsed=0.0009 body={"jsonrpc":"2.0","id":10,"error":{"code":-32005,"message":"delay_capacity","data":{"kind":"delay_capacity","occupied":0.75,"reason":"pressure","score":0.6}}}
+call_refused message=delay_capacity

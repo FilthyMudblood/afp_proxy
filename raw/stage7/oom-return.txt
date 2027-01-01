@@ -1,0 +1,5 @@
+session f8bdd2ea3d917de44a381c438c50a0b0
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798771234314603000-0
+call_http status=200 elapsed=0.0004 body={"jsonrpc":"2.0","id":10,"error":{"code":-32003,"message":"isolate","data":{"entered_child":false,"kind":"isolate","reason":"floor","score":0.3}}}
+call_refused message=isolate

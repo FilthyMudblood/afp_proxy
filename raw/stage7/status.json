@@ -1,0 +1,45 @@
+{
+  "epoch": 0,
+  "accounts": {
+    "15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325\u0000mcp": {
+      "k": "15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325",
+      "c": "mcp",
+      "v": 0.6,
+      "s": 0.6058525,
+      "x": false,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    },
+    "2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1\u0000mcp": {
+      "k": "2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1",
+      "c": "mcp",
+      "v": 0.3,
+      "s": 0.25624266700000004,
+      "x": true,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    },
+    "4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9\u0000mcp": {
+      "k": "4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9",
+      "c": "mcp",
+      "v": 0.3,
+      "s": 0.255808333,
+      "x": true,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    },
+    "e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711\u0000mcp": {
+      "k": "e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711",
+      "c": "mcp",
+      "v": 0.3,
+      "s": 0.170535083,
+      "x": true,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    }
+  }
+}

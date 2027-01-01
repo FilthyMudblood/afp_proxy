@@ -1,0 +1,25 @@
+{
+  "epoch": 0,
+  "accounts": {
+    "attacker\u0000mcp": {
+      "k": "attacker",
+      "c": "mcp",
+      "v": 0.3,
+      "s": 0.104980666,
+      "x": true,
+      "n": 0,
+      "settled": false,
+      "seen": true
+    },
+    "honest\u0000mcp": {
+      "k": "honest",
+      "c": "mcp",
+      "v": 0.6,
+      "s": 0.000293,
+      "x": false,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    }
+  }
+}

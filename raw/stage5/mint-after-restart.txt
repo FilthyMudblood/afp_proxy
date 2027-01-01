@@ -1,0 +1,8 @@
+=== unspent mint receipt after restart ===
+session 02cd489154509fed938c599c998b8c0e
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798631941222901000-0
+call_http status=200 elapsed=0.0006 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"45361947a01efaebd352293ec4c69855","wait_ms":40}}}
+signed nonce=1798631941271385000-1
+call_http status=200 elapsed=0.0045 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"type":"text","text":"Allowed directories:\n/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata"}],"structuredContent":{"content":"Allowed directories:\n/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata"}}}
+call_completed true

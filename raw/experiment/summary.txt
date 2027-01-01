@@ -1,0 +1,4 @@
+arm repeats attack_abort unpaid_remint_child old_key_child honest unpaid_newcomer paid_newcomer paid_remint_child
+free 20 1.000 1.000 0.000 1.000 1.000 0.000 0.000
+freeze 20 1.000 0.000 0.000 1.000 0.000 0.000 0.000
+mint 20 1.000 0.000 0.000 1.000 0.000 1.000 1.000

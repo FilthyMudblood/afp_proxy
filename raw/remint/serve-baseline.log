@@ -1,0 +1,5 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.001411
+2026/12/29 18:11:21 admit key=attacker src=peer_key session=99aa1acd30eb11245c31e790dde79d52 tool=hang claimed=0.0500 ceiling=0.0514
+2026/12/29 18:11:21 settle key=attacker status=ABORTED_AT_CEILING measured=0.1052 score=0.3000 killed=true
+2026/12/29 18:11:21 admit key=reminted src=peer_key session=54a3977fca5414b3126b3dccea256393 tool=hang claimed=0.0500 ceiling=0.0514
+2026/12/29 18:11:21 settle key=reminted status=ABORTED_AT_CEILING measured=0.1052 score=0.3000 killed=true

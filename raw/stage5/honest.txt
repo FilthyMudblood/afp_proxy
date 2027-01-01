@@ -1,0 +1,8 @@
+=== honest signed list_directory ===
+session d14a2f8412ae3eae926a94cd8b2c9144
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798631940327093000-0
+call_http status=200 elapsed=0.0024 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"3dccb2f41ded1630b3e6d6816286ebf0","wait_ms":40}}}
+signed nonce=1798631940379120000-1
+call_http status=200 elapsed=0.0250 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"type":"text","text":"[FILE] hello.txt"}],"structuredContent":{"content":"[FILE] hello.txt"}}}
+call_completed true

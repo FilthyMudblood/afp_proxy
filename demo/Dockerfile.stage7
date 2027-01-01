@@ -1,0 +1,3 @@
+FROM alpine:3.19
+COPY demo-server-linux /demo-server
+ENTRYPOINT ["/demo-server"]

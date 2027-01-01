@@ -1,0 +1,12 @@
+=== baseline attack hang ===
+session 99aa1acd30eb11245c31e790dde79d52
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"fef85b5c53316ed438480ec2ad3ba4d1","wait_ms":40}}}
+call_http status=200 elapsed=0.1188 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.0014109999999999956,"killed":true,"kind":"aborted","measured":0.105190792,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling
+=== baseline reminted hang ===
+session 54a3977fca5414b3126b3dccea256393
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"1a961eead69274a12c2b32fd3491c209","wait_ms":40}}}
+call_http status=200 elapsed=0.1188 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.0014109999999999956,"killed":true,"kind":"aborted","measured":0.105212459,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling

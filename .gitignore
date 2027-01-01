@@ -1,0 +1,9 @@
+.tools/
+/demo-client
+/demo-server
+/demo-server-linux
+/afp-proxy
+/experiment
+ledger*.json
+*.key
+!raw/**/*.log

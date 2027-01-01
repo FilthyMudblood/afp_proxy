@@ -1,0 +1,5 @@
+=== baseline stdio hang then ping ===
+baseline_hang_sent
+baseline_ping_sent
+baseline_ping_completed false
+baseline_host_blocked true

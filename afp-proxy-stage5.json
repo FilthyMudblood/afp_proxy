@@ -1,0 +1,23 @@
+{
+  "listen": "127.0.0.1:8787",
+  "child": [
+    "./demo/fs-server.sh"
+  ],
+  "delta": 0.00019637499999999994,
+  "delta_frozen": true,
+  "grace_ms": 50,
+  "ledger_path": "ledger-stage5.json",
+  "class": "mcp",
+  "calibrate_claim": 0.001,
+  "calibrate_sleep_ms": 50,
+  "calibrate_repeats": 50,
+  "calibrate_tool": "list_directory",
+  "empty_tool": "list_allowed_directories",
+  "unseen_freeze_on_isolation": false,
+  "mint_on_isolation": true,
+  "mint_cost_ms": 200,
+  "require_peer_sig": true,
+  "calibrate_args": {
+    "path": "/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata"
+  }
+}

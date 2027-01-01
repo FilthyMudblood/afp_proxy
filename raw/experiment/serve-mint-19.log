@@ -1,0 +1,14 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.001655
+2026/12/29 18:16:11 admit key=honest src=peer_key session=86f6d8c92cb65004c2b70ec34cc0bd82 tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:16:11 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0002 score=0.6000 killed=false
+2026/12/29 18:16:11 admit key=attacker src=peer_key session=17350f0c2c90189a974c16ee02cd4d48 tool=hang claimed=0.0500 ceiling=0.0517
+2026/12/29 18:16:11 settle key=attacker status=ABORTED_AT_CEILING measured=0.1047 score=0.3000 killed=true
+2026/12/29 18:16:11 refuse mint_required key=reminted session=feefe8d309df77bd1e08ac417e8a1064 tool=hang entered_child=false err=unknown mint receipt
+2026/12/29 18:16:11 refuse isolate key=attacker session=7c04ecef36e3d2e2a641a13655c65030 tool=ping score=0.3000
+2026/12/29 18:16:11 admit key=honest src=peer_key session=02e28c3a947c483ea8306311ae6dc044 tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:16:11 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0002 score=0.6000 killed=false
+2026/12/29 18:16:11 refuse mint_required key=newcomer session=c8049d99845760ef737eae0f1c1f8431 tool=ping entered_child=false err=unknown mint receipt
+2026/12/29 18:16:12 admit key=newcomer-paid src=peer_key session=acd0b25422ab434d00b23a51a107bfd0 tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:16:12 settle key=newcomer-paid status=COMPLETED_WITHIN_BUDGET measured=0.0003 score=0.6000 killed=false
+2026/12/29 18:16:12 admit key=reminted-paid src=peer_key session=724890b618a279368601579fef456c23 tool=hang claimed=0.0500 ceiling=0.0517
+2026/12/29 18:16:12 settle key=reminted-paid status=ABORTED_AT_CEILING measured=0.1048 score=0.3000 killed=true

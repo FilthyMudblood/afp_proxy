@@ -1,0 +1,11 @@
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+listen 127.0.0.1:8787 ungoverned=false delta=0.000196
+Client does not support MCP Roots, using allowed directories set from server args: [
+  '/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata'
+]
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+2026/12/30 19:59:01 admit key=b98ca7bcb86c56f49f71b3fc41b240230f34c055ad02440ca3409adae94bfa68 src=ed25519 session=02cd489154509fed938c599c998b8c0e tool=list_allowed_directories claimed=0.2000 ceiling=0.2002
+2026/12/30 19:59:01 settle key=b98ca7bcb86c56f49f71b3fc41b240230f34c055ad02440ca3409adae94bfa68 status=COMPLETED_WITHIN_BUDGET measured=0.0030 score=0.6000 killed=false

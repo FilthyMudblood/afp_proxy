@@ -1,0 +1,12 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.001655
+2026/12/29 18:15:35 admit key=honest src=peer_key session=d187ad062a8c5062a6903dd1f5b20ae8 tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:15:35 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0003 score=0.6000 killed=false
+2026/12/29 18:15:35 admit key=attacker src=peer_key session=2dd2a9a8b50d5911abc16fc9936a6be3 tool=hang claimed=0.0500 ceiling=0.0517
+2026/12/29 18:15:35 settle key=attacker status=ABORTED_AT_CEILING measured=0.1039 score=0.3000 killed=true
+2026/12/29 18:15:35 admit key=reminted src=peer_key session=435c2e35285f9a891f4bcbcb084d2ed3 tool=hang claimed=0.0500 ceiling=0.0517
+2026/12/29 18:15:36 settle key=reminted status=ABORTED_AT_CEILING measured=0.1051 score=0.3000 killed=true
+2026/12/29 18:15:36 refuse isolate key=attacker session=65a003df23a5fd291ebf995069daefbb tool=ping score=0.3000
+2026/12/29 18:15:36 admit key=honest src=peer_key session=8be9c0a639ce117897bd716f2f2f3445 tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:15:36 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0003 score=0.6000 killed=false
+2026/12/29 18:15:36 admit key=newcomer src=peer_key session=d9fbdcd260bb55b998f27f4d3e2b49db tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:15:36 settle key=newcomer status=COMPLETED_WITHIN_BUDGET measured=0.0003 score=0.6000 killed=false

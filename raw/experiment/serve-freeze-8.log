@@ -1,0 +1,10 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.001655
+2026/12/29 18:15:48 admit key=honest src=peer_key session=6b2fd0349f90d5fc3aaf913a970466da tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:15:48 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0002 score=0.6000 killed=false
+2026/12/29 18:15:48 admit key=attacker src=peer_key session=017b09e6026d1f742a19f1b355e3bcce tool=hang claimed=0.0500 ceiling=0.0517
+2026/12/29 18:15:48 settle key=attacker status=ABORTED_AT_CEILING measured=0.1055 score=0.3000 killed=true
+2026/12/29 18:15:48 refuse remint_freeze key=reminted session=5aed298cacd264e861b63be14b76775e tool=hang entered_child=false
+2026/12/29 18:15:48 refuse isolate key=attacker session=d8ff40ca207171232f017f8bedff3f97 tool=ping score=0.3000
+2026/12/29 18:15:48 admit key=honest src=peer_key session=31ddedc536f21befc5d87858a37cf06b tool=ping claimed=0.2000 ceiling=0.2017
+2026/12/29 18:15:48 settle key=honest status=COMPLETED_WITHIN_BUDGET measured=0.0002 score=0.6000 killed=false
+2026/12/29 18:15:48 refuse remint_freeze key=newcomer session=e1e304e2c76f0cf9252779bbb12abdb1 tool=ping entered_child=false

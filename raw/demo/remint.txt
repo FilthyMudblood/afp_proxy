@@ -1,0 +1,6 @@
+=== reminted identity ===
+session 004ed8c25f865751277540d3b4fb56d3
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"072d9b5aa3e6348199d118f2986c376b","wait_ms":40}}}
+call_http status=200 elapsed=0.0022 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true

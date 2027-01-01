@@ -1,0 +1,10 @@
+=== missing identity ===
+session 04584cf476be7da95e3ec3a2e30cf856
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32011,"message":"missing identity","data":{"reason":"missing_identity"}}}
+call_refused message=missing identity
+=== missing claimed ===
+session 0919b647982459226b5009ba4c18c006
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32012,"message":"claimed must be a finite number \u003e 0","data":{"reason":"missing_claimed"}}}
+call_refused message=claimed must be a finite number > 0

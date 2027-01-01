@@ -1,0 +1,8 @@
+=== honest signed call after kill ===
+session a33d3e68ab7289c2dc3f13491cf63772
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798631940749728000-0
+call_http status=200 elapsed=0.0004 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"1319952405bef6a2351b3a660bd2df60","wait_ms":0}}}
+signed nonce=1798631940757185000-1
+call_http status=200 elapsed=0.0041 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"type":"text","text":"[FILE] hello.txt"}],"structuredContent":{"content":"[FILE] hello.txt"}}}
+call_completed true

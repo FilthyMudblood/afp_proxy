@@ -1,0 +1,7 @@
+session 1c15aab29d164daf7090107da9f755af
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798771234792775000-0
+call_http status=200 elapsed=0.0011 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"e63a9722136a3c46b9f498ca924efc6c","wait_ms":40}}}
+signed nonce=1798771234842374000-1
+call_http status=200 elapsed=0.2028 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"slept 200 ms","type":"text"}]}}
+call_completed true

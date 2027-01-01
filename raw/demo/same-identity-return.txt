@@ -1,0 +1,5 @@
+=== attacker new session same identity ===
+session 30e83e87e7a11b1a8f9b8fc6ab896a93
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32003,"message":"isolate","data":{"entered_child":false,"kind":"isolate","reason":"floor","score":0.3}}}
+call_refused message=isolate

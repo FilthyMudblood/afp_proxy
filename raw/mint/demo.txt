@@ -1,0 +1,48 @@
+=== honest seen before attack ===
+session cf2a60d7589d13d651be6af381118ee5
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"8278f3aafdc4a34c52f5ca881d30e20c","wait_ms":40}}}
+call_http status=200 elapsed=0.0028 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true
+=== attack hang ===
+session 7097dde04df4fec3582afdc5a2051e19
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0003 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"887a008418110fbd011ca93335655cbe","wait_ms":40}}}
+call_http status=200 elapsed=0.1170 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.0014350829999999967,"killed":true,"kind":"aborted","measured":0.10428925,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling
+=== unpaid reminted hang ===
+session 3756a252dea20b2f081746e455a9e7af
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32008,"message":"mint_required","data":{"entered_child":false,"kind":"mint_required","mint_cost_ms":200,"reason":"unknown mint receipt"}}}
+call_refused message=mint_required
+=== immature mint receipt ===
+session af5510037cb85cb8864f1a8327963889
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+mint receipt=5540fe3c6b327ccd0f593a80c3abe883 cost_ms=200 wait=false
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32008,"message":"mint_required","data":{"entered_child":false,"kind":"mint_required","mint_cost_ms":200,"reason":"mint receipt not mature"}}}
+call_refused message=mint_required
+=== old identity new session ===
+session 8d611295ce0752fa1ce778793debac75
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32003,"message":"isolate","data":{"entered_child":false,"kind":"isolate","reason":"floor","score":0.3}}}
+call_refused message=isolate
+=== already-seen honest ping ===
+session ff301345b6f3250467e695d82b90757e
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"16e2d0859fd06f5ecd86b3043ea9faa3","wait_ms":40}}}
+call_http status=200 elapsed=0.0016 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true
+=== paid honest newcomer ===
+session 74ec1d82270bb49098aca0fa81a816b3
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+mint receipt=6b1b093403709dd20f77e116d3ce318d cost_ms=200 wait=true
+call_http status=200 elapsed=0.0004 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"268c13bf40b75711e63a06a8b5d39397","wait_ms":40}}}
+call_http status=200 elapsed=0.0036 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true
+=== paid reminted hang ===
+session 2d74fb23dcdaf004f89a0f8e828ca1f4
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+mint receipt=d080a2f131df40fc6a8b5aa56d08823c cost_ms=200 wait=true
+call_http status=200 elapsed=0.0006 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"c155c54ce26e834290340595b6dd835a","wait_ms":40}}}
+call_http status=200 elapsed=0.1175 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.0014350829999999967,"killed":true,"kind":"aborted","measured":0.103923208,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling

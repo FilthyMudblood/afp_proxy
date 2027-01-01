@@ -1,0 +1,17 @@
+{
+  "listen": "127.0.0.1:8787",
+  "child": [
+    "./demo-server"
+  ],
+  "delta": 0.0014109999999999956,
+  "delta_frozen": true,
+  "grace_ms": 50,
+  "ledger_path": "ledger-remint.json",
+  "class": "mcp",
+  "calibrate_claim": 0.05,
+  "calibrate_sleep_ms": 50,
+  "calibrate_repeats": 200,
+  "calibrate_tool": "work",
+  "empty_tool": "ping",
+  "unseen_freeze_on_isolation": true
+}

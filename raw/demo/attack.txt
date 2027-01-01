@@ -1,0 +1,6 @@
+=== attack hang ===
+session 9f2f36eeec432c296e94de17bafd7099
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"83c57b657f4a3eca5e1c41bde2d208db","wait_ms":40}}}
+call_http status=200 elapsed=0.1182 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.002379124999999996,"killed":true,"kind":"aborted","measured":0.107914791,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling

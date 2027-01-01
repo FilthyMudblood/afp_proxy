@@ -1,0 +1,2 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.002379
+2026/12/29 10:16:38 refuse isolate key=attacker session=a066640ab346f0305d067f0b6767f63b tool=ping score=0.3000

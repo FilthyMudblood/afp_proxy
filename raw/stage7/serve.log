@@ -1,0 +1,22 @@
+listen 127.0.0.1:8787 ungoverned=false delta=0.002416
+2027/01/01 10:40:33 admit key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 src=ed25519 session=df85a4784116cdb829b9c517e90cc8c1 tool=ping claimed=0.5000 ceiling=0.5024 worker=0
+2027/01/01 10:40:33 settle key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 status=COMPLETED_WITHIN_BUDGET measured=0.0008 score=0.6000 killed=false
+2027/01/01 10:40:33 admit key=e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711 src=ed25519 session=2336c5789af9a2acb6f4c8b21369767e tool=ping claimed=0.5000 ceiling=0.5024 worker=0
+2027/01/01 10:40:33 settle key=e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711 status=COMPLETED_WITHIN_BUDGET measured=0.0005 score=0.6000 killed=false
+2027/01/01 10:40:33 admit key=4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9 src=ed25519 session=15e231acd125d3c08cafeec8321f9109 tool=ping claimed=0.5000 ceiling=0.5024 worker=0
+2027/01/01 10:40:33 settle key=4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9 status=COMPLETED_WITHIN_BUDGET measured=0.0005 score=0.6000 killed=false
+2027/01/01 10:40:33 admit key=2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1 src=ed25519 session=8322923509ee3b36ddbde6ac7d94847d tool=ping claimed=0.5000 ceiling=0.5024 worker=0
+2027/01/01 10:40:33 settle key=2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1 status=COMPLETED_WITHIN_BUDGET measured=0.0006 score=0.6000 killed=false
+2027/01/01 10:40:34 admit key=e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711 src=ed25519 session=1a49e42012d4c53c22649d59cca6f264 tool=oom claimed=2.0000 ceiling=2.0024 worker=0
+2027/01/01 10:40:34 admit key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 src=ed25519 session=c0f58582e92a5e3504f9615b31a18004 tool=work claimed=0.5000 ceiling=0.5024 worker=1
+2027/01/01 10:40:34 settle key=e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711 status=ABORTED_AT_CEILING measured=0.1700 score=0.3000 killed=true
+2027/01/01 10:40:34 settle key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 status=COMPLETED_WITHIN_BUDGET measured=0.2023 score=0.6000 killed=false
+2027/01/01 10:40:34 refuse isolate key=e5cbbf8f0b1f3b749e0b0ed1ed3e223b39d78a6221e509992c3c6cfc609dd711 session=f8bdd2ea3d917de44a381c438c50a0b0 tool=ping score=0.3000
+2027/01/01 10:40:34 admit key=4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9 src=ed25519 session=7d1430175ebe34a2dfc31dcccac76f00 tool=cpu claimed=0.2000 ceiling=0.2024 worker=0
+2027/01/01 10:40:34 admit key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 src=ed25519 session=9895baf9541a2f19681da38d959e4af5 tool=work claimed=0.5000 ceiling=0.5024 worker=1
+2027/01/01 10:40:34 settle key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 status=COMPLETED_WITHIN_BUDGET measured=0.2019 score=0.6000 killed=false
+2027/01/01 10:40:34 settle key=4f8210c1a60a08a9f550f15f184e0312d0f936873070366c35bbb92fb04b61d9 status=ABORTED_AT_CEILING measured=0.2553 score=0.3000 killed=true
+2027/01/01 10:40:34 admit key=2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1 src=ed25519 session=f6c12e467bb7625a61b9a3cfe3a033e6 tool=forkbomb claimed=0.2000 ceiling=0.2024 worker=0
+2027/01/01 10:40:34 admit key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 src=ed25519 session=1c15aab29d164daf7090107da9f755af tool=work claimed=0.5000 ceiling=0.5024 worker=1
+2027/01/01 10:40:35 settle key=15862ed2cb34d351fb8df9c591decde11a217607f67491750da79383babd5325 status=COMPLETED_WITHIN_BUDGET measured=0.2009 score=0.6000 killed=false
+2027/01/01 10:40:35 settle key=2b01b1e0aca210ee794395fc43f4a347aae94a4fa92c39b813064ca112dbb3f1 status=ABORTED_AT_CEILING measured=0.2556 score=0.3000 killed=true

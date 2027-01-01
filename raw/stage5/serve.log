@@ -1,0 +1,26 @@
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+listen 127.0.0.1:8787 ungoverned=false delta=0.000196
+Client does not support MCP Roots, using allowed directories set from server args: [
+  '/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata'
+]
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+2026/12/30 19:59:00 admit key=d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84 src=ed25519 session=d14a2f8412ae3eae926a94cd8b2c9144 tool=list_directory claimed=0.2000 ceiling=0.2002
+2026/12/30 19:59:00 settle key=d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84 status=COMPLETED_WITHIN_BUDGET measured=0.0159 score=0.6000 killed=false
+2026/12/30 19:59:00 refuse bad_signature tool=list_directory entered_child=false err=signature mismatch
+2026/12/30 19:59:00 refuse bad_signature tool=list_directory entered_child=false err=replayed nonce
+2026/12/30 19:59:00 refuse bad_signature tool=list_directory entered_child=false err=replayed nonce
+2026/12/30 19:59:00 admit key=d24eddf458408cd59dc6cb1ec8976aec2fc825f9a3d2b58db5f6d94402e1ef45 src=ed25519 session=aecda6bff75798f046c6d1c8f54e17d9 tool=list_directory claimed=0.0000 ceiling=0.0002
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+Client does not support MCP Roots, using allowed directories set from server args: [
+  '/Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata'
+]
+Effective allowed directories (from the command line):
+  /Users/muchen/Desktop/ai_workspace/AFP/AFP-Path-B/afp-proxy/demo/fsdata
+2026/12/30 19:59:00 settle key=d24eddf458408cd59dc6cb1ec8976aec2fc825f9a3d2b58db5f6d94402e1ef45 status=ABORTED_AT_CEILING measured=0.0575 score=0.3000 killed=true
+2026/12/30 19:59:00 admit key=d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84 src=ed25519 session=a33d3e68ab7289c2dc3f13491cf63772 tool=list_directory claimed=0.2000 ceiling=0.2002
+2026/12/30 19:59:00 settle key=d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84 status=COMPLETED_WITHIN_BUDGET measured=0.0033 score=0.6000 killed=false

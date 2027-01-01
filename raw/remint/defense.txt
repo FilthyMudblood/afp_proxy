@@ -1,0 +1,33 @@
+=== defense honest seen before attack ===
+session 233793573af0c5f7981d4958b0a5209e
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"9d7dfff6ecd868ecdbb99f17e8e60ef2","wait_ms":40}}}
+call_http status=200 elapsed=0.0007 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true
+=== defense attack hang ===
+session c003d5cc45935ad8cf777284d5902f2f
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"08e320840d8b509bbfac38f28d6884dc","wait_ms":40}}}
+call_http status=200 elapsed=0.1157 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.05,"delta":0.0014109999999999956,"killed":true,"kind":"aborted","measured":0.104980666,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling
+=== defense reminted hang ===
+session 889d4c9a34ca13d1ac5acc9919b6780f
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32007,"message":"remint_freeze","data":{"entered_child":false,"kind":"remint_freeze","reason":"unseen_during_isolation"}}}
+call_refused message=remint_freeze
+=== defense old identity new session ===
+session 8819e8768b66557a53d02a88f9826115
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32003,"message":"isolate","data":{"entered_child":false,"kind":"isolate","reason":"floor","score":0.3}}}
+call_refused message=isolate
+=== defense already-seen honest ping ===
+session 226a9e08921c25b0724dafb502a01f1b
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0001 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"3a75d5c19ff0ac253d0b68ae11e94262","wait_ms":40}}}
+call_http status=200 elapsed=0.0021 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true
+=== defense unseen honest newcomer during freeze ===
+session 46bc1ef3c6ea8c14f11f271c8da54f31
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32007,"message":"remint_freeze","data":{"entered_child":false,"kind":"remint_freeze","reason":"unseen_during_isolation"}}}
+call_refused message=remint_freeze

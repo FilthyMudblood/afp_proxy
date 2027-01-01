@@ -1,0 +1,6 @@
+=== honest ping after kill ===
+session bb70cd00370fdb6625c35b49accdc29e
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"d5bc3aa7766a831f7840225d88f21f94","wait_ms":40}}}
+call_http status=200 elapsed=0.0027 body={"jsonrpc":"2.0","id":11,"result":{"content":[{"text":"pong","type":"text"}]}}
+call_completed true

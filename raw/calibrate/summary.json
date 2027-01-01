@@ -1,0 +1,15 @@
+{
+  "repeats": 200,
+  "claim": 0.05,
+  "complete_mean": 0.05152981496999995,
+  "complete_p95": 0.052345167,
+  "complete_p99": 0.052379125,
+  "complete_max": 0.052382208,
+  "complete_min": 0.050193083,
+  "empty_mean": 0.00003291041,
+  "empty_p95": 0.00004425,
+  "empty_p99": 0.000063125,
+  "empty_max": 0.000230583,
+  "empty_min": 0.000021042,
+  "delta": 0.002379124999999996
+}

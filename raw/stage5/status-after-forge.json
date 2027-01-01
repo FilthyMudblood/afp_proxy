@@ -1,0 +1,15 @@
+{
+  "epoch": 0,
+  "accounts": {
+    "d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84\u0000mcp": {
+      "k": "d56dee4e21e9a208d56267b4f3bfda35a839597a44930380a40d2f6ac00e6d84",
+      "c": "mcp",
+      "v": 0.6,
+      "s": 0.015920416,
+      "x": false,
+      "n": 0,
+      "settled": true,
+      "seen": true
+    }
+  }
+}

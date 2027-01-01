@@ -1,0 +1,13 @@
+=== replay nonce ===
+session fd4e385c7d767cb0b7031104ba80d672
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=stage5-replay
+call_http status=200 elapsed=0.0009 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"1319952405bef6a2351b3a660bd2df60","wait_ms":40}}}
+signed nonce=stage5-replay
+call_http status=200 elapsed=0.0004 body={"jsonrpc":"2.0","id":11,"error":{"code":-32013,"message":"bad_signature","data":{"entered_child":false,"kind":"bad_signature","reason":"replayed nonce"}}}
+call_refused message=bad_signature
+session e2742736fa5bc9cfe1890c726bc51098
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=stage5-replay
+call_http status=200 elapsed=0.0002 body={"jsonrpc":"2.0","id":10,"error":{"code":-32013,"message":"bad_signature","data":{"entered_child":false,"kind":"bad_signature","reason":"replayed nonce"}}}
+call_refused message=bad_signature

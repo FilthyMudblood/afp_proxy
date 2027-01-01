@@ -1,0 +1,8 @@
+=== over-budget signed call ===
+session aecda6bff75798f046c6d1c8f54e17d9
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798631940511720000-0
+call_http status=200 elapsed=0.0005 body={"jsonrpc":"2.0","id":10,"error":{"code":-32001,"message":"wait","data":{"kind":"wait","score":0.6,"ticket":"d1b5757fb7082596a56866a1fca307e3","wait_ms":40}}}
+signed nonce=1798631940559095000-1
+call_http status=200 elapsed=0.1839 body={"jsonrpc":"2.0","id":11,"error":{"code":-32006,"message":"aborted_at_ceiling","data":{"claimed":0.000001,"delta":0.00019637499999999994,"killed":true,"kind":"aborted","measured":0.05746275,"score":0.3,"status":"ABORTED_AT_CEILING"}}}
+call_refused message=aborted_at_ceiling

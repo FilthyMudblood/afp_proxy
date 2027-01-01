@@ -1,0 +1,6 @@
+=== forged honest key hang/list with attacker signature ===
+session 5784257ee6fd1dd94e7217d1d2518c2f
+initialize {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"resources":{"listChanged":true},"tools":{"listChanged":true}},"protocolVersion":"2025-03-26","serverInfo":{"name":"afp-proxy","version":"0.1.0"}}}
+signed nonce=1798631940424743000-0
+call_http status=200 elapsed=0.0003 body={"jsonrpc":"2.0","id":10,"error":{"code":-32013,"message":"bad_signature","data":{"entered_child":false,"kind":"bad_signature","reason":"signature mismatch"}}}
+call_refused message=bad_signature
